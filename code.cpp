@@ -4,8 +4,8 @@ int main() {
     float C;
     cout <<"Enter temperature in Celcius: " ;
     cin >> C;
-    float F=9.0/5.0*C+32.0; 
+    float F=(float)9.0/5.0*C+32.0; 
     cout<<"Temperature in Farenheit is : " << F <<endl;
     
-    return ;
+    return 0;
 }
