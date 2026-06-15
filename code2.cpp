@@ -5,7 +5,7 @@ int main() {
     for (int i=1;i<=n;i++){
         int m=5;
         for (int i=1;i<=m;i++){
-            cout << "*";
+            cout << "**";
         }
         cout<< endl;
     }
